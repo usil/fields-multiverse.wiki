@@ -1,15 +1,15 @@
 ```
-export HOST=0.0.0.0
-export PORT=1337
-export ADMIN_JWT_SECRET="changeme"
-export API_TOKEN_SALT="changeme"
-export APP_KEYS="toBeModified1,toBeModified2"
 export NODE_ENV="development"
-export DATABASE_CLIENT="mysql"
-export DATABASE_HOST="localhost"
-export DATABASE_PORT=3306
-export DATABASE_NAME="fields_multiverse"
-export DATABASE_USERNAME="changeme"
-export DATABASE_PASSWORD="changeme"
-export DATABASE_SSL=false
+export FIELDS_MULTIVERSE_HOST=0.0.0.0
+export FIELDS_MULTIVERSE_PORT=1337
+export FIELDS_MULTIVERSE_APP_KEYS="toBeModified1,toBeModified2"
+export FIELDS_MULTIVERSE_ADMIN_JWT_SECRET="changeme"
+export FIELDS_MULTIVERSE_API_TOKEN_SALT="
+export FIELDS_MULTIVERSE_DATABASE_CLIENT="mysql"
+export FIELDS_MULTIVERSE_DATABASE_HOST="localhost"
+export FIELDS_MULTIVERSE_DATABASE_PORT=3306
+export FIELDS_MULTIVERSE_DATABASE_NAME="fields_multiverse"
+export FIELDS_MULTIVERSE_DATABASE_USERNAME="changeme"
+export FIELDS_MULTIVERSE_DATABASE_PASSWORD="changeme"
+export FIELDS_MULTIVERSE_DATABASE_SSL=false
 ```
