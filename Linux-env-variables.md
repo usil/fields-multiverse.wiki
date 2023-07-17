@@ -1,5 +1,5 @@
 ```
-export NODE_ENV="development"
+export NODE_ENV="production"
 export FIELDS_MULTIVERSE_HOST=0.0.0.0
 export FIELDS_MULTIVERSE_PORT=1337
 export FIELDS_MULTIVERSE_APP_KEYS="toBeModified1,toBeModified2"
