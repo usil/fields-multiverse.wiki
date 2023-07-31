@@ -33,4 +33,4 @@ npm run start
 
 Follow this steps https://github.com/usil/fields-multiverse/tree/1.0.1-snapshot#demo-mode 
 
-Note: If you have another mysql instance, change the variable **FIELDS_MULTIVERSE_DATABASE_PORT** to 3307 instead the default 3306
+> Note: If you have another mysql instance, change the variable **FIELDS_MULTIVERSE_DATABASE_PORT** to 3307 instead the default 3306
