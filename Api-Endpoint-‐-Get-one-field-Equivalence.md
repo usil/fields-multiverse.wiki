@@ -1,5 +1,3 @@
-## Get the equivalences of one field
-
 **Base Url** : `{{BASE_URL}}`
 
 **Endpoint** : `/api/equivalences-v1?filters[base_field_name][$eq]=gender&filters[base_field_value][$eq]=male`
